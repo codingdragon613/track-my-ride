@@ -1,0 +1,18 @@
+export const POPULAR_VEHICLES = {
+    "Toyota": ["Camry", "Corolla", "RAV4", "Highlander", "Tacoma", "Tundra", "Prius", "4Runner"],
+    "Honda": ["Civic", "Accord", "CR-V", "Pilot", "Odyssey", "HR-V", "Ridgeline"],
+    "Ford": ["F-150", "Escape", "Explorer", "Mustang", "Edge", "Bronco", "Ranger"],
+    "Chevrolet": ["Silverado", "Equinox", "Malibu", "Tahoe", "Suburban", "Traverse", "Colorado"],
+    "Tesla": ["Model 3", "Model Y", "Model S", "Model X", "Cybertruck"],
+    "Nissan": ["Altima", "Rogue", "Sentra", "Frontier", "Pathfinder"],
+    "Jeep": ["Wrangler", "Grand Cherokee", "Cherokee", "Compass", "Gladiator"],
+    "Hyundai": ["Elantra", "Sonata", "Tucson", "Santa Fe", "Palisade"],
+    "Kia": ["Forte", "K5", "Sportage", "Sorento", "Telluride", "Soul"],
+    "Subaru": ["Outback", "Forester", "Crosstrek", "Impreza", "Ascent"],
+    "BMW": ["3 Series", "5 Series", "X3", "X5", "X7"],
+    "Mercedes-Benz": ["C-Class", "E-Class", "GLC", "GLE", "S-Class"],
+    "Audi": ["A4", "A6", "Q5", "Q7", "Q3"],
+    "Lexus": ["RX", "ES", "NX", "GX", "IS"],
+    "Volkswagen": ["Jetta", "Tiguan", "Atlas", "Golf"],
+    "Mazda": ["CX-5", "CX-30", "Mazda3", "CX-9"],
+};
