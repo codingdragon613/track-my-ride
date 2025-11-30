@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/track-my-ride/sw.js', { scope: '/track-my-ride/' })})}
